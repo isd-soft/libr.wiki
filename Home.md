@@ -4,9 +4,9 @@
 * Development
 * Features
 * Scope and mission
-*
-*
-*
+* See the [Functional Requirements](https://github.com/isd-soft/libr/wiki/Functional-Requirements)
+* See the [Non Functional Requirements](https://github.com/isd-soft/libr/wiki/Non-Functional-Requirements)
+* See the [Viewpoint catalogue](https://github.com/isd-soft/libr/wiki/Viewpoint-catalogue)
 *
 *
 *
