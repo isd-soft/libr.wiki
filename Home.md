@@ -11,6 +11,7 @@
 * See the [How to](https://github.com/isd-soft/libr/wiki/How-to)
 * See the [Interface specifications](https://github.com/isd-soft/libr/wiki/Interface-specifications)
 * See the [Security](https://github.com/isd-soft/libr/wiki/Security)
+* See the [User features](https://github.com/isd-soft/libr/wiki/User-features)
 
 
 ## Intro
