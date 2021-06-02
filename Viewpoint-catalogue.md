@@ -9,7 +9,7 @@
 
 * Entity-Relationship View
 
-![](https://ibb.co/QHBPsYr)
+![](https://ibb.co/QHBPsYr/diagram1.png)
 
 
 * Service View
