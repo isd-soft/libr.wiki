@@ -1,5 +1,17 @@
 ## Contents:
 
+* Intro
+* Development
+* Features
+* Scope and mission
+*
+*
+*
+*
+*
+*
+
+
 ## Intro
 
 libr is an Internet based application that can be accessed throughout the internet and can be accessed by anyone who has an internet connection. This Web Application includes a system to manage major library-related functionalities such as finding books, issuing books, returning books, hold requests, tracking books, and fine collection.
