@@ -7,9 +7,7 @@
 
 ![](https://i.ibb.co/0GrCBn4/entity.png)
 
-* Entity-Relationship View
-
-![](https://ibb.co/QHBPsYr/diagram1.png)
+![](https://i.ibb.co/RNTjM3t/diagram1.png)
 
 
 * Service View
