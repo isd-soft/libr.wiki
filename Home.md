@@ -7,9 +7,10 @@
 * See the [Functional Requirements](https://github.com/isd-soft/libr/wiki/Functional-Requirements)
 * See the [Non Functional Requirements](https://github.com/isd-soft/libr/wiki/Non-Functional-Requirements)
 * See the [Viewpoint catalogue](https://github.com/isd-soft/libr/wiki/Viewpoint-catalogue)
-*
-*
-*
+* See the [Admin features](https://github.com/isd-soft/libr/wiki/Admin-features)
+* See the [How to](https://github.com/isd-soft/libr/wiki/How-to)
+* See the [Interface specifications](https://github.com/isd-soft/libr/wiki/Interface-specifications)
+* See the [Security](https://github.com/isd-soft/libr/wiki/Security)
 
 
 ## Intro
