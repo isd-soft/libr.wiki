@@ -2,8 +2,8 @@
 
 ## Informational Catalogue
 * Entity-Relationship View
-![](https://ibb.co/kSX43Gb)
+![](https://i.ibb.co/0GrCBn4/entity.png)
 
 
 * Service View
-![](https://ibb.co/3Fxrbyd)
+![](https://i.ibb.co/ykzfCnP/service.png)
