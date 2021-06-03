@@ -22,7 +22,7 @@ Installing
 
    * Connection url for the database "libr" on port 5432
 
-     spring.datasource.url=jdbc:postgresql://localhost:5432/liber
+     spring.datasource.url=jdbc:postgresql://localhost:5432/libr
 
      spring.datasource.driver-class-name=org.postgresql.Driver
 
