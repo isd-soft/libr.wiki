@@ -20,9 +20,9 @@ Installing
 
 5. Before running application configure your application.properties file to set up your database: check your database name (PostgreSQL), replace the user name and secretKey of your database. For example:
 
-   * Connection url for the database "cbs" on port 5432
+   * Connection url for the database "libr" on port 5432
 
-     spring.datasource.url=jdbc:postgresql://localhost:5432/cbs
+     spring.datasource.url=jdbc:postgresql://localhost:5432/liber
 
      spring.datasource.driver-class-name=org.postgresql.Driver
 
